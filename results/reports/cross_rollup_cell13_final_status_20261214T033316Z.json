@@ -1,0 +1,118 @@
+{
+  "cell": "13_final_results_synthesis_and_reproducibility_audit",
+  "run_tag_utc": "20261214T033316Z",
+  "observation_window_utc": {
+    "start_inclusive": "2026-09-01T00:00:00+00:00",
+    "end_exclusive": "2026-12-01T00:00:00+00:00"
+  },
+  "alpha": 0.05,
+  "input_artifacts": {
+    "cell07_receipt_cohort": "cross_rollup_harmonization_rq1_final_receipt_cohort_20261213T122843Z.csv",
+    "cell08b_receipt_reconciliation": "cross_rollup_harmonization_native_receipt_reconciliation_20261213T140941Z.csv",
+    "cell08b_denominator_summary": "cross_rollup_harmonization_native_denominator_summary_20261213T140941Z.csv",
+    "cell08b_status": "cross_rollup_harmonization_cell08b_final_status_20261213T140941Z.json",
+    "cell09_cost_by_rollup": "cross_rollup_rq1_cost_by_rollup_20261213T142332Z.csv",
+    "cell09_cost_by_stage": "cross_rollup_rq1_cost_by_rollup_stage_20261213T142332Z.csv",
+    "cell09_fee_distribution": "cross_rollup_rq1_fee_distribution_by_rollup_20261213T142332Z.csv",
+    "cell09_monthly_cost": "cross_rollup_rq1_monthly_cost_by_rollup_20261213T142332Z.csv",
+    "cell09_normalization": "cross_rollup_rq1_normalization_summary_20261213T142332Z.csv",
+    "cell09_fee_formula_audit": "cross_rollup_rq1_fee_formula_audit_20261213T142332Z.csv",
+    "cell09_status": "cross_rollup_rq1_cell09_final_status_20261213T142332Z.json",
+    "cell10_latency_samples": "cross_rollup_rq2_native_lifecycle_latency_samples_20261213T143906Z.csv",
+    "cell10_latency_summary": "cross_rollup_rq2_native_lifecycle_latency_summary_20261213T143906Z.csv",
+    "cell10_endpoint_coverage": "cross_rollup_rq2_lifecycle_endpoint_coverage_20261213T143906Z.csv",
+    "cell10_status": "cross_rollup_rq2_cell10_final_status_20261213T143906Z.json",
+    "cell11_exploratory_spearman": "cross_rollup_rq3_within_rollup_spearman_associations_20261213T145444Z.csv",
+    "cell11b_base_fee_coverage": "cross_rollup_rq3_l1_base_fee_descriptive_summary_20261213T194854Z.csv",
+    "cell11b_native_link_validation": "cross_rollup_rq3_l1_base_fee_native_link_validation_20261213T194854Z.csv",
+    "cell11b_status": "cross_rollup_rq3_cell11b_final_status_20261213T194854Z.json",
+    "cell11c_panel": "cross_rollup_rq3_11c_transformed_native_unit_panel_20261213T195543Z.csv",
+    "cell11c_fee_reconciliation": "cross_rollup_rq3_11c_exact_fee_reconciliation_20261213T195543Z.csv",
+    "cell11c_model_diagnostics": "cross_rollup_rq3_11c_model_stability_diagnostics_20261213T195543Z.csv",
+    "cell11c_coefficients": "cross_rollup_rq3_11c_standardized_model_coefficients_20261213T195543Z.csv",
+    "cell11c_sample_audit": "cross_rollup_rq3_11c_model_sample_audit_20261213T195543Z.csv",
+    "cell11c_vif": "cross_rollup_rq3_11c_predictor_vif_audit_20261213T195543Z.csv",
+    "cell11c_zero_count_audit": "cross_rollup_rq3_11c_starknet_zero_count_audit_20261213T195543Z.csv",
+    "cell11c_status": "cross_rollup_rq3_cell11c_final_status_20261213T195543Z.json",
+    "cell12_registry": "cross_rollup_cell12_hypothesis_registry_20261213T200401Z.csv",
+    "cell12_results": "cross_rollup_cell12_formal_hypothesis_test_results_20261213T200401Z.csv",
+    "cell12_family_summary": "cross_rollup_cell12_holm_family_summary_20261213T200401Z.csv",
+    "cell12_scope_exclusions": "cross_rollup_cell12_hypothesis_scope_exclusions_20261213T200401Z.csv",
+    "cell12_paired_stage_test": "cross_rollup_cell12_zksync_paired_stage_duration_test_20261213T200401Z.csv",
+    "cell12_zero_duration_audit": "cross_rollup_cell12_zksync_zero_duration_measurement_audit_20261213T200401Z.csv",
+    "cell12_status": "cross_rollup_cell12_final_status_20261213T200401Z.json",
+    "scroll_ledger": "cross_rollup_harmonization_scroll_native_unit_ledger_20261213T140941Z.csv",
+    "linea_ledger": "cross_rollup_harmonization_linea_native_unit_ledger_20261213T140941Z.csv",
+    "starknet_ledger": "cross_rollup_harmonization_starknet_native_unit_ledger_20261213T140941Z.csv",
+    "zksync_ledger": "cross_rollup_harmonization_zksync_batch_native_unit_ledger_20261213T140941Z.csv",
+    "cell10_zksync_exclusion_audit": "cross_rollup_rq2_zksync_stage_metadata_exclusion_audit_20261213T143906Z.csv",
+    "cell12_paired_samples": "cross_rollup_cell12_zksync_paired_stage_duration_samples_20261213T200401Z.csv"
+  },
+  "cohort": {
+    "canonical_receipts": 20794,
+    "unique_receipt_hashes": 20794,
+    "native_units": 10006,
+    "lifecycle_intervals": 15071
+  },
+  "rq1": {
+    "execution_fee_wei": 4778800322847454696,
+    "blob_fee_wei": 49226086304317440,
+    "total_settlement_fee_wei": 4828026409151772136,
+    "execution_fee_share_pct": 98.98040975478082,
+    "blob_fee_share_pct": 1.0195902452191823,
+    "inferential_cross_rollup_ranking": "NOT_TESTED_COMPARABILITY_LIMITATION"
+  },
+  "rq2": {
+    "latency_interval_count": 15071,
+    "negative_intervals": 0,
+    "zero_intervals": 1,
+    "starknet_endpoint": "UNAVAILABLE_IN_AUDITED_SOURCE_SCHEMA",
+    "cross_rollup_ranking": "NOT_TESTED_ENDPOINT_SEMANTICS_DIFFER",
+    "zksync_paired_batches": 4330,
+    "zksync_paired_date_clusters": 90,
+    "zksync_median_paired_difference_sec": 79806.0,
+    "zksync_mean_paired_difference_sec": 52298.156120092375,
+    "zksync_paired_p_holm_within_family": 4.316641050317876e-43,
+    "zksync_paired_p_holm_global": 6.474961575476814e-42
+  },
+  "rq3": {
+    "native_unit_panel_rows": 10006,
+    "base_fee_coverage_pct_min": 100.0,
+    "fitted_exploratory_models": 11,
+    "unavailable_models_due_source_limitations": 1,
+    "max_continuous_predictor_vif": 8.23266953693188,
+    "max_vif_rollup": "scroll",
+    "max_vif_model": "total_settlement_cost",
+    "max_vif_predictor": "z_ln1p_da_blob_gas"
+  },
+  "formal_hypothesis_testing": {
+    "hypotheses": 15,
+    "families": 5,
+    "significant_within_family_holm": 6,
+    "significant_global_holm": 5,
+    "holm_within_recalculation_max_abs_difference": 9.90960785651751e-17,
+    "holm_global_recalculation_max_abs_difference": 9.638557313396134e-17,
+    "causal_interpretation_permitted": false
+  },
+  "validation": {
+    "checks_total": 46,
+    "checks_passed": 46,
+    "checks_failed": 0,
+    "status": "PASS",
+    "failed_check_ids": []
+  },
+  "outputs": {
+    "chapter_draft": "cross_rollup_cell13_results_discussion_draft_20261214T033316Z.md",
+    "rq1_summary": "cross_rollup_cell13_rq1_final_summary_20261214T033316Z.csv",
+    "rq2_summary": "cross_rollup_cell13_rq2_final_summary_20261214T033316Z.csv",
+    "hypothesis_decisions": "cross_rollup_cell13_formal_hypothesis_decisions_20261214T033316Z.csv",
+    "holm_family_recalculation": "cross_rollup_cell13_holm_family_recalculation_20261214T033316Z.csv",
+    "validation_checks": "cross_rollup_cell13_validation_checks_20261214T033316Z.csv",
+    "evidence_inventory": "cross_rollup_cell13_evidence_inventory_20261214T033316Z.csv",
+    "figures": [
+      "cross_rollup_cell13_rq1_cost_composition_20261214T033316Z.png",
+      "cross_rollup_cell13_rq2_native_latency_medians_20261214T033316Z.png",
+      "cross_rollup_cell13_rq3_formal_coefficients_20261214T033316Z.png"
+    ]
+  }
+}

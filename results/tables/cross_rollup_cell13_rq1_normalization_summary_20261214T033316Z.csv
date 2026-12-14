@@ -1,0 +1,5 @@
+rollup,l2_transaction_count,settlement_fee_per_observed_l2_tx_eth,denominator_status,interpretation_note
+linea,,,UNAVAILABLE_IN_AUDITED_SOURCES,No verified L2 transaction denominator. L2 block count is not a substitute.
+scroll,1442744.0,0.00000116947268710744078228708627448805886560609505220607398124685,AVAILABLE_IN_AUDITED_SOURCE,Uses the audited sum of native-unit L2 transaction counts.
+starknet,15402.0,0.0000892215605807812097779509154655239579275418776782236073237242,OBSERVED_DENOMINATOR_WITH_751_ZERO_COUNT_UNITS_REVIEW,"Uses the sum of mapped rpc_transaction_count values. 751 mapped units have zero count; interpret as observed mapped count, not automatically as a complete rollup-wide transaction denominator."
+zksync,1627666.0,0.00000090649115181980652173111682617932671690629404312678399622527,AVAILABLE_IN_AUDITED_SOURCE,Uses the audited sum of native-unit L2 transaction counts.
